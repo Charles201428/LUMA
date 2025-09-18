@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environments
+.venv/
+.env
+.env.*
+
+# Editor/OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Playwright artifacts (none expected in repo root, keep if present)
+playwright-report/
+blob-report/
+
+# Logs
+*.log
+
+# Keep scraped outputs
+# (events.json, events_full.json, events_deep*.json, events_all/ should be committed)

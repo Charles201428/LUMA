@@ -1,0 +1,27 @@
+{
+  "title": "Whitepaper Reading @ House of ZK",
+  "organizers": [
+    "00-Rongxin",
+    "HoZK"
+  ],
+  "location": "Alcove at Caldwell House",
+  "status": null,
+  "price_text": null,
+  "attendees_count": null,
+  "cover_image_alt": null,
+  "cover_image_url": "https://og.luma.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=419/api/event-one?calendar_avatar=https%3A%2F%2Fimages.lumacdn.com%2Fcalendars%2F18%2F3df05b10-6a39-4585-8e5c-9719391ff527&calendar_name=Whitepaper%20Reading%20Club&color0=%23ffffff&color1=%23000000&color2=%23a5a8aa&color3=%23515252&host_avatar=https%3A%2F%2Fimages.lumacdn.com%2Favatars%2Fvi%2F1aaed353-67be-4e4d-aa57-b9ad7ce181d4&host_name=00-Rongxin&img=https%3A%2F%2Fimages.lumacdn.com%2Fevent-covers%2Fxa%2Fe23e0468-6241-4851-b898-0a2e5455e1f9.png&name=Whitepaper%20Reading%20%40%20House%20of%20ZK",
+  "url": "https://luma.com/s8cfjr2k",
+  "detail_title": "Whitepaper Reading @ House of ZK",
+  "detail_organizers": [
+    "00-Rongxin",
+    "HoZK"
+  ],
+  "date_text": "2025-09-29T11:30:00.000+08:00",
+  "time_text": "2025-09-29T11:30:00.000+08:00 -> 2025-09-29T17:00:00.000+08:00",
+  "timezone_text": "GMT+08:00",
+  "registration_status": "Register",
+  "registration_required": true,
+  "description_text": "Agenda:\n11:30am: Boundless Paper (RISC-Zero) (link)\n1:00pm: [Lagrange]\n2:30pm: BitVM 2 & 3 evolution (ZKM/GOAT Network)\n4:00pm: TEE based wallet (PassWallet/Stanford) (link)\nFormat\nRound table discussions with the Authors (No Panels)\nSummaries: We create summaries to help everyone understand.\nLightFood + Drinks\nWe want to thank House of ZK for providing us the space and for making this a reality.\n\nHouse of ZK\nHoZK is a platform dedicated to exploring and promoting the latest advancements in the Zero-Knowledge industry, designed to be a one-stop hub for anyone interested in ZK, and consists of three main pillars: Podcast, Journal, and Events. Each pillar is uniquely curated to provide exclusive insights about the cutting-edge developments in the industry, ultimately providing a communal space where ideas are shared, discussed, and developed.\n\nWhitepaper Reading Club\nThe Whitepaper Reading Club is a community of 600 passionate engineers, founders, core-devs, students, researchers, in Singapore, Malaysia and Bangkok and New York who come together every month to read and discuss blockchain papers https://wprc.club/en/about.\n\nBittensor (Jul 2025)\n\nMakerDAO + Ethena (Sep 2024)\n\nWe create detailed and easy to understand summaries for each paper (summaries) and have held 50+ sessions since June 2023, covering topics from Account Abstraction, Parallel Chains, EIPs, Bitcoin Ecosystem to AIXCrypto. We are ecosystem-agnostic, not for profit and with a strong focus on projects with technical, product or social innovations.",
+  "description_html": null,
+  "raw_html": null
+}

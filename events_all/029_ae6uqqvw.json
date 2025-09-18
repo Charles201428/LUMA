@@ -1,0 +1,27 @@
+{
+  "title": "Verifying Intelligence: Where ZK Meets AI",
+  "organizers": [
+    "HoZK",
+    "Boundless"
+  ],
+  "location": "Alcove at Caldwell House",
+  "status": null,
+  "price_text": null,
+  "attendees_count": null,
+  "cover_image_alt": null,
+  "cover_image_url": "https://og.luma.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=419/api/event-one?calendar_avatar=https%3A%2F%2Fimages.lumacdn.com%2Fcalendars%2Fmh%2F845a0b01-9dfc-413a-8301-6304f0b636d3.jpg&calendar_name=House%20of%20ZK&color0=%23f3ecc9&color1=%23f1cdaa&color2=%23070606&color3=%2323c3f7&host_avatar=https%3A%2F%2Fimages.lumacdn.com%2Favatars%2Fhm%2F438a9031-77ca-4e4a-ba23-3243fd9a0cf5.jpg&host_name=HoZK&img=https%3A%2F%2Fimages.lumacdn.com%2Fevent-covers%2Fln%2F136d86e4-1e44-41ec-81bb-9c42b5a8c03d.jpg&name=Verifying%20Intelligence%3A%20Where%20ZK%20Meets%20AI",
+  "url": "https://luma.com/ae6uqqvw",
+  "detail_title": "Verifying Intelligence: Where ZK Meets AI",
+  "detail_organizers": [
+    "HoZK",
+    "Boundless"
+  ],
+  "date_text": "2025-09-29T11:00:00.000+08:00",
+  "time_text": "2025-09-29T11:00:00.000+08:00 -> 2025-09-29T17:00:00.000+08:00",
+  "timezone_text": "GMT+08:00",
+  "registration_status": "Register",
+  "registration_required": true,
+  "description_text": "House of ZK and Boundless in partnership with Google Cloud are co-organizing Verifying Intelligence - Where ZK Meets AI: an exclusive one-day event exploring the frontier of zero-knowledge proofs and artificial intelligence, and the convergence point between them: Verifiable AI.\nThrough panels, keynotes, and interviews, the event will map the state of the art, highlight active research directions, and outline the opportunities and challenges in building systems that are not only intelligent, but verifiable.\nMore details: https://www.hozk.io/events/zk-ai-summit\n\nAbout Co-hosts\n\nHouse of ZK - HoZK is a platform dedicated to exploring and promoting the latest advancements in the Zero-Knowledge industry, designed to be a one-stop hub for anyone interested in ZK, and consists of three main pillars: Podcast, Journal, and Events. Each pillar is uniquely curated to provide exclusive insights about the cutting-edge developments in the industry, ultimately providing a communal space where ideas are shared, discussed, and developed.\n\nBoundless is the universal ZK protocol that makes blockchains internet-scale. Its novel incentive mechanism, Proof of Verifiable Work (PoVW), and native token $ZKC reward prover nodes for generating proofs that power L1s, rollups, bridges, and applications across all ecosystems. PoVW turns proving itself into the source of new value, making ZKC the first ZK-mined token.\nBy offloading execution to Boundless and verifying proofs onchain, compute becomes abundant rather than scarce. As more provers join, capacity grows and blockchains, once bound by computational limits, become verifiable infrastructure that scales like the internet itself.\n\n\nFor sponsorship opportunities, please reach out to contact@hozk.io \nFor speaking opportunities, please fill out the form & the team will reach out to you!",
+  "description_html": null,
+  "raw_html": null
+}
